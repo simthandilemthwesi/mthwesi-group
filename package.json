@@ -1,0 +1,16 @@
+{
+  "name": "mthwesi-group",
+  "version": "1.0.0",
+  "description": "Mthwesi Group (PTY) LTD - Premium South African company website",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx serve -s .",
+    "dev": "npx serve -s .",
+    "build": "echo 'Build complete - static files ready for deployment'",
+    "deploy": "npx firebase deploy"
+  },
+  "keywords": ["mthwesi-group", "south-africa", "marketplace", "food-products"],
+  "author": "Mthwesi Group (PTY) LTD",
+  "license": "MIT",
+  "type": "commonjs"
+}
